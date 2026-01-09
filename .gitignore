@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+
+# Pywikibot
+apicache/
+*.lwp
+throttle.ctrl
+
+# AmdrelBot
+*.db
+*.db.*
+cookies.txt
+subtitles/
